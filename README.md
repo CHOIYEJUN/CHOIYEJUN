@@ -49,12 +49,12 @@
       <h3>🎓 국민대 · AI</h3>
       <p>
         국민대학교 소프트웨어융합대학원에서 인공지능을 공부하고 있습니다.<br/>
-        <b>딥러닝</b>과 <b>프롬프트와LLM</b> 관련 스터디를 진행중입니다. <br/>
-        지금은 <b>가치평가 예측모델</b> 관련 연구를 하고 있습니다.
+        <b>딥러닝</b> 과 <b>프롬프트와LLM</b> 관련 스터디를 진행중입니다. <br/>
+        현재는 <b>LLM 가중치 프로그래밍</b> 연구를 하고 있습니다.
       </p>
       <br/>
       <p>
-        <code>XGBoost</code> · <code>Embedding MLP</code> · <code>실거래 시계열</code>
+        <code>XGBoost</code> · <code>Embedding MLP</code> · <code>LLM</code> · <code>Weight-Space Programming</code> · <code>이상탐지</code>
       </p>
     </td>
   </tr>
@@ -98,14 +98,19 @@
 
 <table>
   <tr>
-    <td valign="top">
-      <h3>🏠 Valuation Model — 전세가 예측</h3>
-      <p>
-        아파트 매매·전세 실거래가를 결합해 <b>전세가 / 전세가율</b>을 예측하는 연구 프로젝트.
-        물건과 단지 특성에 따라 학습 구간을 나누고, one-hot 의존을 embedding으로 개선.
-      </p>
-      <p>
-        <code>Python</code> · <code>XGBoost</code> · <code>Embedding MLP</code> · <code>시계열 분할</code>
+      <td valign="top">
+        <h3>🧠 LLM Weight-Space Programming — 금융 이상탐지</h3>
+        <p>
+          학습 없이 LLM이 신경망 가중치를 <b>직접 작성</b>할 때, 지도학습을 얼마나 대신할 수 있는지 탐색하는 연구.
+          공개 데이터에서 LLM의 데이터셋 기억을 확인한 뒤, 모델이 학습할 수 없었던 시점에 직접 생성한 자금세탁 합성 데이터로 평가.
+        </p>
+        <ul>
+          <li>정답 라벨 없이도 비지도 탐지(IF)보다 높은 출발점 <b>AUPRC 0.10 → 0.42~0.44</b></li>
+          <li>정답 500개 조건에서 별도 튜닝 없이 <b>교차 검증으로 조정한 MLP와 같은 수준</b></li>
+          <li>사전 등록 판정 규칙 · 오염 감사 · 조건별 5회 반복</li>
+        </ul>
+        <p>
+          <code>Claude Fable</code> · <code>MLP</code> · <code>AML</code> · <code>Contamination Audit</code>
       </p>
     </td>
   </tr>
