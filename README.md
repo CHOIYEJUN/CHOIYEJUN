@@ -6,7 +6,7 @@
 <!-- Typing -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=22&duration=3200&pause=900&color=20C997&center=true&vCenter=true&width=920&lines=%ED%95%B4%EC%99%B8+%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C+%ED%8E%8C%EB%B1%85%ED%82%B9+%EC%A4%91%EA%B3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9D%84+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4.;Frontend+first.+Full-stack+when+it+matters.;%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%EC%97%90%EC%84%9C+%EA%B0%80%EC%B9%98%ED%8F%89%EA%B0%80+%EC%98%88%EC%B8%A1%EB%AA%A8%EB%8D%B8%EC%9D%84+%EC%97%B0%EA%B5%AC%ED%95%A9%EB%8B%88%EB%8B%A4.;It's+been+1448+days+since+I+started+coding+for+that+dream." alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=22&duration=3200&pause=900&color=20C997&center=true&vCenter=true&width=920&lines=%ED%95%B4%EC%99%B8+%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C+%ED%8E%8C%EB%B1%85%ED%82%B9+%EC%A4%91%EA%B3%84+%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9D%84+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4.;Frontend+first.+Full-stack+when+it+matters.;%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%EC%97%90%EC%84%9C+LLM+%EA%B0%80%EC%A4%91%EC%B9%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84+%EC%97%B0%EA%B5%AC%ED%95%A9%EB%8B%88%EB%8B%A4.;It's+been+1448+days+since+I+started+coding+for+that+dream." alt="typing" />
   </a>
 </p>
 
