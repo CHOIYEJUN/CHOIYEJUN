@@ -54,7 +54,7 @@
       </p>
       <br/>
       <p>
-        <code>XGBoost</code> · <code>Embedding MLP</code> · <code>LLM</code> · <code>Weight-Space Programming</code> · <code>이상탐지</code>
+        <code>LLM</code> · <code>Weight-Space Programming</code> · <code>이상탐지</code>
       </p>
     </td>
   </tr>
